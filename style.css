@@ -1,0 +1,368 @@
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #e8edf3;
+    color: #333;
+    padding: 35px 15px;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.cv-container {
+    max-width: 950px;
+    margin: auto;
+    background: #f8f9fb;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* ENCABEZADO */
+.header {
+    background: linear-gradient(135deg, #173b70, #3478b9);
+    color: white;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+/* FOTOGRAFÍA */
+.photo-container {
+    flex-shrink: 0;
+}
+
+.profile-photo {
+    width: 185px;
+    height: 185px;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* INFORMACIÓN DEL ENCABEZADO */
+.header-info h1 {
+    font-size: 30px;
+    line-height: 1.3;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.header-info h2 {
+    font-size: 17px;
+    font-weight: 400;
+    margin-bottom: 12px;
+    color: #e5efff;
+}
+
+.header-info p {
+    font-size: 14px;
+}
+
+/* CONTENIDO */
+.content {
+    padding: 30px 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* TARJETAS */
+.card {
+    background: white;
+    padding: 23px 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    border: 1px solid #edf0f4;
+}
+
+/* TÍTULOS DE SECCIÓN */
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #173b70;
+    font-size: 17px;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+}
+
+/* ICONOS */
+.icon {
+    width: 35px;
+    height: 35px;
+    background: #e4efff;
+    color: #1d5795;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 17px;
+    flex-shrink: 0;
+}
+
+/* INFORMACIÓN PERSONAL */
+.personal-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 17px;
+}
+
+.personal-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 14px;
+}
+
+.personal-item strong {
+    color: #173b70;
+}
+
+/* DESCRIPCIÓN */
+.description {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* FORMACIÓN ACADÉMICA */
+.academic-info {
+    background: #f0f5fc;
+    border-radius: 10px;
+    padding: 18px;
+}
+
+.education-item h4 {
+    color: #173b70;
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.education-item p {
+    color: #444;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.education-item span {
+    color: #777;
+    font-size: 13px;
+}
+
+.academic-divider {
+    height: 1px;
+    background: #d5e0ed;
+    margin: 18px 0;
+}
+
+/* HABILIDADES */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.skill-box {
+    background: #edf4fc;
+    color: #254f7e;
+    padding: 15px 10px;
+    border-radius: 9px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.skill-box span {
+    display: block;
+    color: #2875b9;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+/* IDIOMAS */
+.languages {
+    background: #f0f5fc;
+    padding: 15px;
+    border-radius: 9px;
+}
+
+.language-item {
+    display: flex;
+    justify-content: space-between;
+    color: #254f7e;
+    font-size: 14px;
+}
+
+/* PIE DE PÁGINA */
+.footer {
+    background: #173b70;
+    color: white;
+    text-align: center;
+    padding: 28px 25px;
+}
+
+.footer h3 {
+    font-size: 17px;
+    letter-spacing: 1.5px;
+    margin-bottom: 22px;
+}
+
+.footer-contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px 30px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 13px;
+    color: #f0f5ff;
+}
+
+.contact-icon {
+    font-size: 17px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    margin-top: 25px;
+    padding-top: 18px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #d5e5fa;
+}
+
+/* DISEÑO PARA TABLETS */
+@media (max-width: 768px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    .header {
+        padding: 30px 20px;
+        gap: 22px;
+    }
+
+    .profile-photo {
+        width: 145px;
+        height: 145px;
+    }
+
+    .header-info h1 {
+        font-size: 24px;
+    }
+
+    .content {
+        padding: 22px 18px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* DISEÑO PARA CELULARES */
+@media (max-width: 550px) {
+
+    body {
+        padding: 10px 7px;
+    }
+
+    .cv-container {
+        border-radius: 12px;
+    }
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 15px;
+        gap: 18px;
+    }
+
+    .profile-photo {
+        width: 150px;
+        height: 150px;
+    }
+
+    .header-info h1 {
+        font-size: 23px;
+    }
+
+    .header-info h2 {
+        font-size: 15px;
+    }
+
+    .content {
+        padding: 18px 12px;
+        gap: 15px;
+    }
+
+    .card {
+        padding: 20px 15px;
+    }
+
+    .section-title {
+        font-size: 15px;
+    }
+
+    .personal-info {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-contact {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .contact-item {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+/* IMPRESIÓN */
+@media print {
+
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .cv-container {
+        box-shadow: none;
+        max-width: 100%;
+    }
+
+    .card {
+        break-inside: avoid;
+    }
+
+    .footer {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .header {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}
