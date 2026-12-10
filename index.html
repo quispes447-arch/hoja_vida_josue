@@ -1,203 +1,268 @@
-
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hoja de Vida - Josue</title>
+
+    <title>Hoja de Vida - Yoel Sebastian</title>
+
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <main class="cv-container">
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
 
-        <!-- ENCABEZADO -->
-        <header class="header">
+        <img src="img/perfil2.jpg.jpeg"
+             alt="Fotografía de perfil"
+             class="foto-perfil">
 
-            <div class="photo-container">
-                <img src="img/perfil3.jpg.jpeg"
-                     alt="Fotografía de Josue Daniel"
-                     class="profile-photo">
-            </div>
+        <h1>Yoel Sebastian Chachaqui Quispe</h1>
 
-            <div class="header-info">
-                <h1>JOSUE DANIEL<br>BLANCO VICENTE</h1>
-                <h2>Estudiante de Ingeniería de Sistemas</h2>
-                <p> Los Lotes / Santa Cruz - Bolivia</p>
-            </div>
+        <p class="titulo-profesional">
+            Estudiante de Ingeniería de Sistemas
+        </p>
 
-        </header>
+        <p class="contacto">
+            quispes447@gmail.com |
+            +591 67840017 |
+            Santa Cruz, Bolivia
+        </p>
 
-        <!-- CONTENIDO PRINCIPAL -->
-        <section class="content">
+        <button id="btn-tema" class="theme-toggle" type="button">
+            🌙 Modo oscuro
+        </button>
 
-            <!-- INFORMACIÓN PERSONAL -->
-            <article class="card">
-                <h3 class="section-title">
-                    <span class="icon">👤</span>
-                    INFORMACIÓN PERSONAL
-                </h3>
+    </header>
 
-                <div class="personal-info">
-                    <div class="personal-item">
-                        <strong>Nombre completo:</strong>
-                        <span>josue daniel blanco vicente</span>
-                    </div>
+    <main>
 
-                    <div class="personal-item">
-                        <strong>Cédula de identidad:</strong>
-                        <span>74689769</span>
-                    </div>
+        <!-- PERFIL PROFESIONAL -->
+        <section id="perfil">
 
-                    <div class="personal-item">
-                        <strong>Fecha de nacimiento:</strong>
-                        <span>28/10/2006</span>
-                    </div>
+            <h2>Perfil Profesional</h2>
 
-                    <div class="personal-item">
-                        <strong>Edad:</strong>
-                        <span>20 años</span>
-                    </div>
-                </div>
-            </article>
-
-            <!-- PERFIL PERSONAL -->
-            <article class="card">
-                <h3 class="section-title">
-                    <span class="icon">📝</span>
-                    PERFIL PERSONAL
-                </h3>
-
-                <p class="description">
-                    Estudiante de Ingeniería de Sistemas, responsable y
-                    puntual, con ganas de aprender, adquirir nuevos
-                    conocimientos y trabajar en equipo. Me caracterizo
-                    por tener una actitud positiva y disposición para
-                    desarrollar nuevas habilidades.
-                </p>
-            </article>
-
-            <!-- FORMACIÓN ACADÉMICA -->
-            <article class="card">
-                <h3 class="section-title">
-                    <span class="icon">🎓</span>
-                    FORMACIÓN ACADÉMICA
-                </h3>
-
-                <div class="academic-info">
-
-                    <div class="education-item">
-                        <h4>Universidad Privada Domingo Savio (UPDS)</h4>
-                        <p>Ingeniería de Sistemas</p>
-                        <span>2025 - Actualmente</span>
-                    </div>
-
-                    <div class="academic-divider"></div>
-
-                    <div class="education-item">
-                        <h4>Unidad Educativa Hernando Siles Reyes</h4>
-                        <p>Educación secundaria</p>
-                        <span>Finalizado en 2023</span>
-                    </div>
-
-                </div>
-            </article>
-
-            <!-- HABILIDADES -->
-            <article class="card">
-                <h3 class="section-title">
-                    <span class="icon">💡</span>
-                    HABILIDADES
-                </h3>
-
-                <div class="skills-container">
-
-                    <div class="skill-box">
-                        <span>✓</span>
-                        Trabajo en equipo
-                    </div>
-
-                    <div class="skill-box">
-                        <span>✓</span>
-                        Puntualidad
-                    </div>
-
-                    <div class="skill-box">
-                        <span>✓</span>
-                        Responsabilidad
-                    </div>
-
-                </div>
-            </article>
-
-            <!-- IDIOMAS -->
-            <article class="card">
-                <h3 class="section-title">
-                    <span class="icon">🌎</span>
-                    IDIOMAS
-                </h3>
-
-                <div class="languages">
-                    <div class="language-item">
-                        <strong>IDIOMA:</strong>
-                        <span>Español</span>
-                    </div>
-                </div>
-            </article>
-
-            <!-- EXPERIENCIA -->
-            <article class="card">
-                <h3 class="section-title">
-                    <span class="icon">💼</span>
-                    EXPERIENCIA Y CAPACITACIONES
-                </h3>
-
-                <p class="description">
-                    Actualmente no cuento con experiencia laboral formal
-                    ni cursos adicionales. Tengo interés en aprender y
-                    adquirir experiencia profesional.
-                </p>
-            </article>
+            <p>
+                Soy estudiante de la carrera Ingeniería de Sistemas,
+                interesado en la tecnología, el desarrollo web
+                y la innovación digital. Me considero una
+                persona responsable, creativa y comprometida
+                con el aprendizaje y el trabajo en equipo.
+            </p>
 
         </section>
 
-        <!-- PIE DE PÁGINA: CONTACTOS -->
-        <footer class="footer">
+        <!-- FORMACIÓN ACADÉMICA -->
+        <section id="formacion">
 
-            <h3>INFORMACIÓN DE CONTACTO</h3>
+            <h2>Formación Académica</h2>
 
-            <div class="footer-contact">
+            <ul>
+                <li>
+                    <strong>2025 - Presente:</strong>
+                    Universaidad Privada Domingo Savio Ingeniería de Sistemas.
+                </li>
 
-                <div class="contact-item">
-                    <span class="contact-icon">📞</span>
-                    <span>74689769</span>
-                </div>
+                <li>
+                    <strong>2014 - 2020:</strong>
+                    UE Luis Espinal Camp1 Bachillerato en Educación Secundaria.
+                </li>
+            </ul>
 
-                <div class="contact-item">
-                    <span class="contact-icon">✉️</span>
-                    <span>josuedn007@gmail.com</span>
-                </div>
+        </section>
 
-                <div class="contact-item">
-                    <span class="contact-icon">📍</span>
-                    <span>los lotes Santa Cruz, Bolivia</span>
-                </div>
+        <!-- HABILIDADES -->
+        <section id="habilidades">
 
-                <div class="contact-item">
-                    <span class="contact-icon">📷</span>
-                    <span>Instagram: @dnns_j7</span>
-                </div>
+            <h2>Habilidades</h2>
+
+            <div class="habilidades-tecnicas">
+
+                <h3>Habilidades Técnicas</h3>
+
+                <ul>
+                    <li>HTML5 y CSS3</li>
+                    <li>Microsoft Word</li>
+                    <li>Microsoft Excel</li>
+                    <li>Programación básica</li>
+                    <li>Manejo de herramientas digitales</li>
+                </ul>
 
             </div>
 
-            <p class="footer-bottom">
-                HOJA DE VIDA | Josue Vicente
+            <div class="habilidades-blandas">
+
+                <h3>Habilidades Blandas</h3>
+
+                <ul>
+                    <li>Trabajo en equipo</li>
+                    <li>Comunicación efectiva</li>
+                    <li>Responsabilidad</li>
+                    <li>Creatividad</li>
+                    <li>Adaptabilidad</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <!-- PROYECTOS Y EXPERIENCIA -->
+        <section id="proyectos">
+
+            <h2>Proyectos y Experiencia</h2>
+
+            <div class="proyecto">
+
+                <h3>Proyecto de Diseño Web</h3>
+
+                <p>
+                    Desarrollo de páginas web utilizando
+                    HTML5 y CSS3, aplicando diseños modernos,
+                    organización de contenido y adaptación
+                    a diferentes dispositivos.
+                </p>
+
+            </div>
+
+            <div class="proyecto">
+
+                <h3>Proyectos Académicos</h3>
+
+                <p>
+                    Participación en trabajos universitarios
+                    relacionados con programación, tecnología
+                    y desarrollo de soluciones digitales.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- IDIOMAS -->
+        <section id="idiomas">
+
+            <h2>Idiomas</h2>
+
+            <ul>
+                <li>Español: Nativo.</li>
+                <li>Inglés: Básico.</li>
+            </ul>
+
+        </section>
+
+        <!-- CALCULADORA DE PROMEDIO -->
+        <section id="calculadora">
+
+            <h2>Calculadora de Promedio</h2>
+
+            <p>
+                Ingresa tus tres notas para calcular tu promedio académico.
             </p>
 
-        </footer>
+            <div class="calculadora-contenedor">
+
+                <label for="nota1">Primera nota:</label>
+
+                <input type="number"
+                       id="nota1"
+                       placeholder="Ingrese la primera nota"
+                       min="0"
+                       max="100"
+                       step="any">
+
+                <label for="nota2">Segunda nota:</label>
+
+                <input type="number"
+                       id="nota2"
+                       placeholder="Ingrese la segunda nota"
+                       min="0"
+                       max="100"
+                       step="any">
+
+                <label for="nota3">Tercera nota:</label>
+
+                <input type="number"
+                       id="nota3"
+                       placeholder="Ingrese la tercera nota"
+                       min="0"
+                       max="100"
+                       step="any">
+
+                <button type="button" id="btn-calcular">
+                    Calcular Promedio
+                </button>
+
+                <p id="resultado-promedio" aria-live="polite"></p>
+
+            </div>
+
+        </section>
+
+        <!-- VALIDACIÓN DE FORMULARIO -->
+        <section id="contacto-formulario">
+
+            <h2>Formulario de Contacto</h2>
+
+            <p>
+                Completa los siguientes campos para enviar un mensaje.
+            </p>
+
+            <form id="form-contacto" novalidate>
+
+                <label for="nombre">Nombre completo:</label>
+
+                <input type="text"
+                       id="nombre"
+                       placeholder="Ingrese su nombre">
+
+                <label for="email">Correo electrónico:</label>
+
+                <input type="email"
+                       id="email"
+                       placeholder="Ingrese su correo">
+
+                <label for="mensaje">Mensaje:</label>
+
+                <textarea id="mensaje"
+                          placeholder="Escriba su mensaje"></textarea>
+
+                <button type="submit">
+                    Enviar formulario
+                </button>
+
+                <p id="mensaje-error" aria-live="polite"></p>
+
+                <p id="mensaje-exito" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+        <!-- REFERENCIAS -->
+        <section id="referencias">
+
+            <h2>Referencias</h2>
+
+            <p>
+                Disponibles a solicitud.
+            </p>
+
+        </section>
 
     </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <p>
+            © 2026 Yoel Sebastian Chachaqui Quispe |
+            Hoja de Vida
+        </p>
+
+    </footer>
 
 </body>
 </html>
